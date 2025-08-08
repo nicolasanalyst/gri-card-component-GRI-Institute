@@ -1,0 +1,139 @@
+body {
+  background: #f4f4f4;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.gri-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  padding: 16px;
+  max-width: 500px;
+  width: 100%;
+}
+
+.gri-badge {
+  display: flex;
+  align-items: center;
+  font-size: 0.85em;
+  color: #999;
+  font-weight: bold;
+  gap: 6px;
+}
+
+.gri-badge svg {
+  width: 18px;
+  height: 18px;
+}
+
+.gri-header {
+  display: flex;
+  align-items: flex-start;
+  margin-top: 10px;
+  gap: 12px;
+}
+
+.gri-avatar {
+  position: relative;
+}
+
+.gri-avatar img:first-child {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.gri-flag {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+}
+
+.gri-info {
+  flex: 1;
+}
+
+.gri-info h2 {
+  margin: 0;
+  color: #b79e5c;
+  font-size: 1.2em;
+}
+
+.gri-role, .gri-company {
+  margin: 0;
+  color: #777;
+  font-size: 0.9em;
+}
+
+.gri-tags {
+  margin: 6px 0 0;
+  color: #22306a;
+  font-weight: bold;
+}
+
+.gri-logo {
+  width: 60px;
+  object-fit: contain;
+}
+
+.gri-match {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.gri-progress {
+  flex: 1;
+  height: 8px;
+  background: #e0e0e0;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.gri-progress div {
+  height: 100%;
+  background: #22306a;
+}
+
+.gri-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+button {
+  flex: 1;
+  padding: 8px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.btn-outline {
+  border: 1px solid #c2b281;
+  background: transparent;
+  color: #c2b281;
+}
+
+.btn-filled {
+  background: rgb(212, 175, 55);
+  border: none;
+  color: white;
+}
+
+.btn-filled svg {
+  width: 16px;
+  height: 16px;
+}
